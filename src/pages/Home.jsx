@@ -54,7 +54,7 @@ export default function Home() {
           </p>
           {justThanked ? (
             <p className="thanks" role="status">
-              Sizga ham katta rahmat, yaxshi bayram! 🎄
+              Sizga ham katta rahmat! 🎄
             </p>
           ) : (
             <button className="btn" onClick={thank}>Rahmat</button>
